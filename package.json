@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "to learn backend from youtube chai aur code",
+  "keywords": [
+    "script",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "shreyansh sahani",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
